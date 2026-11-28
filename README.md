@@ -84,7 +84,8 @@ plt.axis('off')
 plt.show()
 ~~~
 # OUTPUT;
-![alt text](image.png)
+<img width="326" height="421" alt="image" src="https://github.com/user-attachments/assets/a1f7323b-59d8-4bd9-b502-b822bf2949c5" />
+
 # Step 4: Apply Sobel operator
 ## CODE:
 ~~~
@@ -177,8 +178,9 @@ plt.show()
 
 ---
 # OUTPUT:
-![alt text](image-1.png)
-![alt text](image-2.png)
+<img width="1148" height="433" alt="image" src="https://github.com/user-attachments/assets/2a37b214-d6a3-43e8-bc17-db3e3ac7a480" />
+<img width="1147" height="430" alt="image" src="https://github.com/user-attachments/assets/854e746f-a620-47ec-8cfc-eca6fe23e305" />
+
 ## Output
 
 ###  Sobel Edge Detector
