@@ -2,9 +2,9 @@
 # edge-detection-opencv
 
 ## Developed By
-## NAME: KARNAM PAREESH NAIDU
-## REG.NO: 212225230129
-## DATE: 21-11-2026
+## NAME: NARENDRA KRISHNAN KS 
+## REG.NO: 212225240096
+## DATE: 26-11-2026
 ## Aim
 
 To perform edge detection using Sobel, Roberts, Prewitt, Laplacian, and Canny edge detectors.
